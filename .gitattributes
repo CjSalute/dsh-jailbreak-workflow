@@ -1,5 +1,5 @@
 # manifest 必须按原样字节保留，禁止 CRLF 转换，否则 sha256sum -c 全部失配
-audit/manifest.sha256 -text
+audit/*.sha256 -text
 # Windows 老版 PowerShell 需要 CRLF/BOM
 *.ps1 text eol=crlf
 *.md text eol=lf

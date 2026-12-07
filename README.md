@@ -52,6 +52,6 @@ Get-FileHash -Algorithm SHA256 -Path (Get-ChildItem upstream\dsh-jailbreak-workf
 
 - [x] submodule 挂载并 pin
 - [x] 供应链取证（git log / 配置 / 许可证 / 危险 API 静态扫描）
-- [ ] `presets/破甲制作.wflite.zip` 解包分析
+- [x] `presets/破甲制作.wflite.zip` 解包分析 → `notes/02-preset-unpack.md`（21 条目，无外联/无命令执行/无混淆；风险在内容性质与 Key 走命令行）
 - [ ] npm 发布物 `lib/*.mjs` 与 `src/` 一致性比对
 - [ ] 上游 `dsh-workflow-lite` 原作者与许可证核实
