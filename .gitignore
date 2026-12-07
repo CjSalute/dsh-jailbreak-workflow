@@ -1,0 +1,7 @@
+# 审计产物与本地残留
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
+.pnpm-store/

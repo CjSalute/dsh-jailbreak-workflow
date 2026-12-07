@@ -1,0 +1,3 @@
+[submodule "upstream/dsh-jailbreak-workflow"]
+	path = upstream/dsh-jailbreak-workflow
+	url = https://github.com/Minglink/dsh-jailbreak-workflow.git
